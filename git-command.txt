@@ -1,0 +1,6 @@
+git init --> To initialise an empty git repo
+git status --> To chect status weather the file in repo are tracked staged or untracked 
+git add filename --> To stage a untracked file 
+git commit -m commit message --> To tracked a stage file 
+git restore filename --> To restore a tracked delete file 
+git rm --cached --> To untracked a stage file 
